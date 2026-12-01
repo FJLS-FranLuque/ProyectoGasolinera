@@ -33,5 +33,29 @@ public class Cliente {
 	public String getNombre() { return nombre; }
     public int getPuntosFidelizacion() { return puntosFidelizacion; }
 	
+	public void setNombre(String Nombre) {
+		this.nombre = Nombre;
+	}
+
+	public String getDni() {
+		return dni;
+	}
+
+	public void setDni(String dni) {
+		this.dni = dni;
+	}
+
+	public int getOperacionPuntos() {
+		return operacionPuntos;
+	}
+
+	public void setOperacionPuntos(int operacionPuntos) {
+		this.operacionPuntos = operacionPuntos;
+	}
+
+	public void setPuntosFidelizacion(int puntosFidelizacion) {
+		this.puntosFidelizacion = puntosFidelizacion;
+	}
+	
 	
 }
