@@ -30,8 +30,9 @@ public class Comida {
 		if (quiereComida) {
 			System.out.println("¿Que quiere comprar?");
 			System.out.println(
-					"Comida: \n1.PatatasFritas \n2.Bocadillos \n3.Hamburguesas \n4.Hot Dog \n5.Pizza \n6.Chocolates");
-			System.out.println("Refrescos: \n1.Agua \n2.Refresco \n3.BebidasEnergeticas");
+					"Comida: \n1.PatatasFritas \n2.Bocadillos \n3.Hamburguesas \n4.Hot Dog \n5.Pizza \n6.Chocolates\nRefrescos: \n1.Agua \n2.Refresco \n3.BebidasEnergeticas");
+		}else if(!quiereComida) {
+			System.out.println("No has comprada nada");
 		}
 		return quiereComida;
 	}
@@ -53,7 +54,7 @@ public class Comida {
 				stock = 100;
 				stock--;
 				precioTotal += precio;
-			} else if (tipoComida.equals("Chocolate")) {
+			} else if (tipoComida.equals("Chocolates")) {
 				precio = 2;
 				stock = 100;
 				stock--;

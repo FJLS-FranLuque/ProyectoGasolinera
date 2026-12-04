@@ -10,7 +10,7 @@ public class GasolineraMain {
 		
 		BufferedReader entrada = new BufferedReader (new InputStreamReader(System.in));
 		
-		String NombreCliente,modeloCoche,matriculaCoche = null,NombreCombustible,tipoComida = null;
+		String NombreCliente,modeloCoche,matriculaCoche = null,NombreCombustible,tipoComida = null, tipoLavado = null;
 		String DNI = null;
 		Boolean dnivalido = false, matriculaValido = false, quiereComida = false, comprarMas = false;;
 		double CantidadLitro;
@@ -21,6 +21,8 @@ public class GasolineraMain {
 		Vehiculo v1 = new Vehiculo();
 		Combustible com1 = new Combustible();
 		Comida comida1 = new Comida();
+		Lavadero l1 = new Lavadero();
+		SorteoGasolinera sg1 = new SorteoGasolinera();
 		
 		System.out.println("\n¿Cual es tu nombre?");
 		NombreCliente = entrada.readLine();
@@ -142,11 +144,31 @@ public class GasolineraMain {
 			tipoComida = entrada.readLine();
 		}
 		
+		if(quiereComida){
 		comida1.preciosComidas(comprarMas,quiereMas,tipoComida);
+		}
 		
-		
+		if(quiereComida) {
 		System.out.println(comida1.getPrecioTotal());
+		}
 		
+		System.out.println("\n¿Que tipo de lavado quieres?");
+		System.out.println("1.Basico");
+		System.out.println("2.Plus");
+		System.out.println("3.Premium");
+		tipoLavado = entrada.readLine();
+		
+		l1.calcularPrecioLavadero(tipoLavado);
+		
+		System.out.println(l1.getPrecio());
+		
+		System.out.println("\n¡¡Vamos a ver si has obtenido un numero para el sorteo y si te ha tocado!!");
+		
+		sg1.participarSorteo(CantidadLitro);
+		
+		sg1.SorteoNumero();
+		
+		System.out.println("Muchas Gracias Por Venir a Nuestra Gasolina Box Express");
 		
 		
 		

@@ -4,12 +4,17 @@ public class Lavadero {
 	private String tipoPrograma;
 	private double precio;
 	
+	public Lavadero() {
+		this.tipoPrograma = "";
+		this.precio = 0;
+	}
+	
 	public Lavadero(String TipoPrograma,double Precio) {
 		this.tipoPrograma = TipoPrograma;
 		this.precio = Precio;
 	}
 	
-	public String calcularPrecioLavadero() {
+	public String calcularPrecioLavadero(String tipoPrograma) {
 		if (tipoPrograma.equals("Basico")) {
 			precio = 2;
 		}else if(tipoPrograma.equals("Plus")){
@@ -28,8 +33,8 @@ public class Lavadero {
 		this.tipoPrograma = tipoPrograma;
 	}
 
-	public double getPrecio() {
-		return precio;
+	public String getPrecio() {
+		return "Precio Lavado Seleccionado es: "+precio+" €";
 	}
 
 	public void setPrecio(double precio) {
