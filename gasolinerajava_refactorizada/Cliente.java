@@ -1,4 +1,4 @@
-package gasolinerajava_refactorizada;
+package Gasolinera;
 
 public class Cliente {
 	private String nombre;
@@ -30,8 +30,13 @@ public class Cliente {
         }
     }
 	
-	public String getNombre() { return nombre; }
-    public int getPuntosFidelizacion() { return puntosFidelizacion; }
+	public String getNombre() { 
+		return nombre; 
+	}
+	
+    public int getPuntosFidelizacion() {
+    	return puntosFidelizacion; 
+    }
 	
 	public void setNombre(String Nombre) {
 		this.nombre = Nombre;
@@ -56,6 +61,5 @@ public class Cliente {
 	public void setPuntosFidelizacion(int puntosFidelizacion) {
 		this.puntosFidelizacion = puntosFidelizacion;
 	}
-	
 	
 }
