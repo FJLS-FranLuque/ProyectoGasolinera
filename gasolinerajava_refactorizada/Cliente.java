@@ -1,4 +1,4 @@
-package Gasolinera;
+package gasolinerajava_refactorizada;
 
 public class Cliente {
 	private String nombre;
